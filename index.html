@@ -6,6 +6,22 @@
     <title>ResumeCraft — Build a Resume That Gets You Hired</title>
     <meta name="description" content="Build beautiful, ATS-friendly resumes in minutes. The affordable resume builder for modern job seekers. Start free.">
     <meta name="theme-color" content="#080d27">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://resumecraft.com/">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ResumeCraft">
+    <meta property="og:title" content="ResumeCraft — Build a Resume That Gets You Hired">
+    <meta property="og:description" content="Build beautiful, ATS-friendly resumes in minutes. The affordable resume builder for modern job seekers. Start free.">
+    <meta property="og:url" content="https://resumecraft.com/">
+    <meta property="og:image" content="https://resumecraft.com/og-image.png">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ResumeCraft — Build a Resume That Gets You Hired">
+    <meta name="twitter:description" content="Build beautiful, ATS-friendly resumes in minutes. The affordable resume builder for modern job seekers. Start free.">
+    <meta name="twitter:image" content="https://resumecraft.com/og-image.png">
+    <!-- Favicon (inline SVG) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23080d27'/><text x='50%25' y='52%25' dominant-baseline='central' text-anchor='middle' font-family='Georgia,serif' font-size='20' font-weight='bold' fill='url(%23g)'><tspan>R</tspan></text><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%233b6bff'/><stop offset='100%25' stop-color='%2300c8ff'/></linearGradient></defs></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -49,6 +65,25 @@
             -webkit-font-smoothing: antialiased;
         }
 
+        /* ===== SKIP LINK ===== */
+        .skip-link {
+            position: absolute;
+            top: -100%;
+            left: 16px;
+            padding: 12px 24px;
+            background: var(--gradient);
+            color: white;
+            font-weight: 700;
+            font-size: 14px;
+            border-radius: 0 0 8px 8px;
+            text-decoration: none;
+            z-index: 10001;
+            transition: top 0.2s ease;
+        }
+        .skip-link:focus {
+            top: 0;
+        }
+
         /* ===== GLOBAL ===== */
         .container {
             max-width: 1200px;
@@ -63,7 +98,7 @@
         }
         .section-tag {
             display: inline-block;
-            font-size: 12px;
+            font-size: 13px;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 2px;
@@ -72,7 +107,7 @@
         }
         .section-header h2 {
             font-family: var(--font-display);
-            font-size: clamp(2rem, 4vw, 3rem);
+            font-size: clamp(2.4rem, 5vw, 3.8rem);
             line-height: 1.15;
             margin-bottom: 16px;
         }
@@ -84,7 +119,7 @@
             font-style: italic;
         }
         .section-header p {
-            font-size: 1.05rem;
+            font-size: 1.25rem;
             color: var(--gray-300);
             line-height: 1.6;
         }
@@ -96,7 +131,7 @@
             padding: 14px 28px;
             border-radius: 10px;
             font-family: var(--font-body);
-            font-size: 15px;
+            font-size: 16px;
             font-weight: 700;
             text-decoration: none;
             border: none;
@@ -128,7 +163,7 @@
         }
         .btn-ghost-dark:hover { background: rgba(59, 107, 255, 0.08); }
         .btn-sm { padding: 10px 20px; font-size: 13px; border-radius: 8px; }
-        .btn-lg { padding: 18px 36px; font-size: 17px; }
+        .btn-lg { padding: 18px 36px; font-size: 18px; }
 
         /* ===== NAVIGATION ===== */
         .nav {
@@ -178,7 +213,7 @@
         .nav-links a {
             color: var(--gray-300);
             text-decoration: none;
-            font-size: 14px;
+            font-size: 15px;
             font-weight: 500;
             transition: color 0.2s;
         }
@@ -189,7 +224,7 @@
             color: white;
             text-decoration: none;
             border-radius: 8px;
-            font-size: 14px;
+            font-size: 15px;
             font-weight: 700;
             transition: all 0.25s ease;
         }
@@ -267,14 +302,14 @@
             background: rgba(59, 107, 255, 0.1);
             border: 1px solid rgba(59, 107, 255, 0.2);
             border-radius: 100px;
-            font-size: 13px;
+            font-size: 14px;
             font-weight: 600;
             color: var(--blue-bright);
             margin-bottom: 24px;
         }
         .hero-title {
             font-family: var(--font-display);
-            font-size: clamp(2.8rem, 5.5vw, 4.5rem);
+            font-size: clamp(3.5rem, 6.5vw, 5.5rem);
             line-height: 1.08;
             margin-bottom: 24px;
             letter-spacing: -0.02em;
@@ -287,7 +322,7 @@
             font-style: italic;
         }
         .hero-subtitle {
-            font-size: 1.15rem;
+            font-size: 1.35rem;
             color: var(--gray-300);
             line-height: 1.7;
             margin-bottom: 36px;
@@ -452,7 +487,7 @@
         .stat-number {
             display: block;
             font-family: var(--font-display);
-            font-size: clamp(1.5rem, 3vw, 2rem);
+            font-size: clamp(1.8rem, 3.5vw, 2.4rem);
             background: var(--gradient);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -460,7 +495,7 @@
             margin-bottom: 4px;
         }
         .stat-label {
-            font-size: 12px;
+            font-size: 14px;
             color: var(--gray-500);
             font-weight: 600;
             text-transform: uppercase;
@@ -515,14 +550,84 @@
             font-weight: 800;
         }
         .problem-card h3 {
-            font-size: 1.15rem;
+            font-size: 1.3rem;
             margin-bottom: 10px;
             font-weight: 700;
         }
         .problem-card p {
-            font-size: 0.9rem;
+            font-size: 1.1rem;
             color: var(--gray-300);
             line-height: 1.6;
+        }
+
+        /* ===== HOW IT WORKS ===== */
+        .how-it-works {
+            padding: 100px 0;
+            background: var(--navy-mid);
+        }
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            position: relative;
+        }
+        .steps-grid::before {
+            content: '';
+            position: absolute;
+            top: 52px;
+            left: calc(16.66% + 40px);
+            right: calc(16.66% + 40px);
+            height: 3px;
+            background: var(--gradient);
+            border-radius: 2px;
+            opacity: 0.3;
+        }
+        .step-card {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        .step-number {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: var(--gradient);
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            color: white;
+            position: relative;
+        }
+        .step-number::after {
+            content: '';
+            position: absolute;
+            inset: -6px;
+            border-radius: 50%;
+            border: 2px solid rgba(59, 107, 255, 0.2);
+        }
+        .step-icon {
+            display: block;
+            font-size: 28px;
+            margin-bottom: 16px;
+        }
+        .step-card h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .step-card p {
+            font-size: 1.1rem;
+            color: var(--gray-300);
+            line-height: 1.6;
+            max-width: 280px;
+            margin: 0 auto;
+        }
+        @media (max-width: 768px) {
+            .steps-grid { grid-template-columns: 1fr; gap: 48px; }
+            .steps-grid::before { display: none; }
         }
 
         /* ===== FEATURES ===== */
@@ -559,12 +664,12 @@
             margin-bottom: 20px;
         }
         .feature-card h3 {
-            font-size: 1.1rem;
+            font-size: 1.25rem;
             margin-bottom: 10px;
             font-weight: 700;
         }
         .feature-card p {
-            font-size: 0.9rem;
+            font-size: 1.1rem;
             color: var(--gray-300);
             line-height: 1.6;
         }
@@ -598,57 +703,222 @@
             position: relative;
             overflow: hidden;
         }
-        /* Template text line abstractions */
-        .tp-line { height: 3px; border-radius: 2px; margin-bottom: 3px; background: #ddd; }
-        .tp-line-dark { background: #333; }
-        .tp-line-accent { background: var(--blue); }
-        .tp-heading { height: 5px; border-radius: 2px; margin-bottom: 5px; background: #333; }
-        .tp-w100 { width: 100%; } .tp-w90 { width: 90%; } .tp-w80 { width: 80%; }
-        .tp-w70 { width: 70%; } .tp-w60 { width: 60%; } .tp-w50 { width: 50%; }
-        .tp-w40 { width: 40%; } .tp-w30 { width: 30%; }
-        .tp-gap { height: 8px; } .tp-gap-sm { height: 5px; }
-        .tp-section-label { height: 3px; width: 40%; background: var(--blue); border-radius: 2px; margin-bottom: 6px; margin-top: 4px; }
+        /* Template preview - miniature real-text resume styles */
+        .tp-name {
+            font-family: var(--font-body);
+            font-weight: 800;
+            color: #1a1a2e;
+            line-height: 1.2;
+        }
+        .tp-title-text {
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+        .tp-contact-text {
+            color: #999;
+        }
+        .tp-section-head {
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding-bottom: 2px;
+        }
+        .tp-entry-name {
+            font-weight: 700;
+            color: #1a1a2e;
+        }
+        .tp-entry-meta {
+            color: #999;
+        }
+        .tp-desc {
+            color: #666;
+            line-height: 1.4;
+        }
+        .tp-skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2px;
+        }
+        .tp-skill-tag {
+            padding: 1px 4px;
+            border-radius: 2px;
+            font-weight: 600;
+        }
 
         /* Modern template - sidebar layout */
-        .tpl-modern { display: flex; }
+        .tpl-modern {
+            display: flex;
+            font-size: 4.5px;
+        }
         .tpl-modern .tp-sidebar {
-            width: 34%;
-            background: var(--navy);
-            padding: 16px 8px;
+            width: 35%;
+            background: #0a0f2c;
+            padding: 14px 8px;
+            color: rgba(255,255,255,0.75);
         }
-        .tpl-modern .tp-sidebar .tp-line { background: rgba(255,255,255,0.25); }
-        .tpl-modern .tp-sidebar .tp-heading { background: rgba(255,255,255,0.6); }
-        .tpl-modern .tp-sidebar .tp-section-label { background: var(--cyan); }
-        .tpl-modern .tp-avatar {
-            width: 28px; height: 28px; border-radius: 50%;
-            background: var(--blue); margin: 0 auto 10px;
+        .tpl-modern .tp-sidebar .tp-name {
+            color: #fff;
+            font-size: 7.5px;
+            text-align: center;
+            margin-bottom: 2px;
         }
-        .tpl-modern .tp-main { flex: 1; padding: 16px 10px; }
+        .tpl-modern .tp-sidebar .tp-title-text {
+            color: var(--cyan);
+            font-size: 4px;
+            text-align: center;
+            margin-bottom: 6px;
+        }
+        .tpl-modern .tp-sidebar .tp-contact-text {
+            color: rgba(255,255,255,0.5);
+            font-size: 3.8px;
+            margin-bottom: 6px;
+            line-height: 1.6;
+        }
+        .tpl-modern .tp-sidebar .tp-section-head {
+            color: var(--cyan);
+            font-size: 4px;
+            margin: 6px 0 3px;
+            border-bottom: 0.5px solid rgba(255,255,255,0.15);
+        }
+        .tpl-modern .tp-sidebar .tp-desc {
+            color: rgba(255,255,255,0.55);
+            font-size: 3.8px;
+        }
+        .tpl-modern .tp-sidebar .tp-skill-tag {
+            background: rgba(0,200,255,0.15);
+            color: var(--cyan);
+            font-size: 3.5px;
+        }
+        .tpl-modern .tp-main {
+            flex: 1;
+            padding: 14px 10px;
+        }
+        .tpl-modern .tp-main .tp-section-head {
+            color: var(--blue);
+            font-size: 4.5px;
+            margin: 6px 0 3px;
+            border-bottom: 0.5px solid #e0e0e0;
+        }
+        .tpl-modern .tp-main .tp-entry-name { font-size: 5px; }
+        .tpl-modern .tp-main .tp-entry-meta { font-size: 3.8px; }
+        .tpl-modern .tp-main .tp-desc { font-size: 4px; }
 
-        /* Classic template - traditional */
-        .tpl-classic { padding: 16px 14px; text-align: center; }
-        .tpl-classic .tp-name-block { height: 8px; width: 50%; background: #1a1a2e; border-radius: 2px; margin: 0 auto 4px; }
-        .tpl-classic .tp-title-block { height: 4px; width: 35%; background: #888; border-radius: 2px; margin: 0 auto 8px; }
-        .tpl-classic .tp-divider { height: 1px; background: #333; margin: 8px 0; }
-        .tpl-classic .tp-body { text-align: left; }
-        .tpl-classic .tp-section-label { background: #333; height: 4px; width: 30%; }
+        /* Classic template - traditional centered header */
+        .tpl-classic {
+            padding: 16px 14px;
+            font-size: 4.5px;
+        }
+        .tpl-classic .tp-header {
+            text-align: center;
+            padding-bottom: 6px;
+            border-bottom: 1.5px solid #1a1a2e;
+            margin-bottom: 6px;
+        }
+        .tpl-classic .tp-name {
+            font-family: var(--font-display);
+            font-size: 10px;
+        }
+        .tpl-classic .tp-title-text {
+            font-size: 4.5px;
+            color: #666;
+            text-transform: none;
+            font-weight: 500;
+            margin-bottom: 3px;
+        }
+        .tpl-classic .tp-contact-text { font-size: 3.8px; }
+        .tpl-classic .tp-section-head {
+            font-family: var(--font-display);
+            font-size: 6px;
+            color: #1a1a2e;
+            margin: 7px 0 3px;
+            padding-bottom: 2px;
+            border-bottom: 0.5px solid #ccc;
+            text-transform: none;
+            letter-spacing: 0;
+            font-weight: 400;
+        }
+        .tpl-classic .tp-entry-name { font-size: 5px; }
+        .tpl-classic .tp-entry-meta { font-size: 3.8px; }
+        .tpl-classic .tp-desc { font-size: 4px; }
 
-        /* Creative template - big header */
-        .tpl-creative .tp-header-block {
+        /* Creative template - bold gradient header */
+        .tpl-creative {
+            font-size: 4.5px;
+        }
+        .tpl-creative .tp-header {
             background: linear-gradient(135deg, #6366f1, #a855f7);
-            padding: 20px 12px 14px;
+            padding: 18px 12px 12px;
+            color: white;
         }
-        .tpl-creative .tp-header-block .tp-heading { background: rgba(255,255,255,0.8); width: 55%; }
-        .tpl-creative .tp-header-block .tp-line { background: rgba(255,255,255,0.35); }
-        .tpl-creative .tp-creative-body { padding: 10px 12px; }
-        .tpl-creative .tp-section-label { background: #6366f1; }
+        .tpl-creative .tp-header .tp-name {
+            color: #fff;
+            font-size: 9px;
+        }
+        .tpl-creative .tp-header .tp-title-text {
+            color: rgba(255,255,255,0.8);
+            font-size: 4.5px;
+            margin-bottom: 4px;
+        }
+        .tpl-creative .tp-header .tp-contact-text {
+            color: rgba(255,255,255,0.55);
+            font-size: 3.8px;
+        }
+        .tpl-creative .tp-body {
+            padding: 10px 12px;
+        }
+        .tpl-creative .tp-section-head {
+            color: #6366f1;
+            font-size: 4.5px;
+            margin: 6px 0 3px;
+            border-bottom: 0.5px solid #e0e0e0;
+        }
+        .tpl-creative .tp-entry-name { font-size: 5px; }
+        .tpl-creative .tp-entry-meta { font-size: 3.8px; }
+        .tpl-creative .tp-desc { font-size: 4px; }
+        .tpl-creative .tp-skill-tag {
+            background: rgba(99,102,241,0.1);
+            color: #6366f1;
+            font-size: 3.5px;
+        }
 
         /* Minimal template - ultra clean */
-        .tpl-minimal { padding: 20px 14px; }
-        .tpl-minimal .tp-name-block { height: 6px; width: 40%; background: #1a1a2e; border-radius: 1px; margin-bottom: 3px; }
-        .tpl-minimal .tp-thin-rule { height: 1px; background: #e0e0e0; margin: 8px 0; }
-        .tpl-minimal .tp-section-label { background: #1a1a2e; height: 2px; width: 25%; margin-bottom: 8px; margin-top: 6px; }
-        .tpl-minimal .tp-line { background: #e0e0e0; height: 2px; }
+        .tpl-minimal {
+            padding: 20px 16px;
+            font-size: 4.5px;
+        }
+        .tpl-minimal .tp-name {
+            font-weight: 300;
+            font-size: 9px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 1px;
+        }
+        .tpl-minimal .tp-title-text {
+            font-size: 4.5px;
+            font-weight: 400;
+            color: #999;
+            text-transform: none;
+            letter-spacing: 0;
+            margin-bottom: 3px;
+        }
+        .tpl-minimal .tp-contact-text { font-size: 3.5px; color: #bbb; }
+        .tpl-minimal .tp-thin-rule {
+            height: 0.5px;
+            background: #ddd;
+            margin: 6px 0;
+        }
+        .tpl-minimal .tp-section-head {
+            font-size: 4px;
+            font-weight: 700;
+            color: #1a1a2e;
+            letter-spacing: 2px;
+            margin: 8px 0 4px;
+            text-transform: uppercase;
+        }
+        .tpl-minimal .tp-entry-name { font-size: 5px; font-weight: 600; }
+        .tpl-minimal .tp-entry-meta { font-size: 3.5px; color: #bbb; }
+        .tpl-minimal .tp-desc { font-size: 4px; color: #888; }
 
         .template-info {
             padding: 16px 18px;
@@ -656,7 +926,7 @@
             align-items: center;
             justify-content: space-between;
         }
-        .template-name { font-weight: 700; font-size: 15px; }
+        .template-name { font-weight: 700; font-size: 16px; }
         .template-badge {
             font-size: 11px;
             font-weight: 700;
@@ -709,7 +979,7 @@
             white-space: nowrap;
         }
         .pricing-tier {
-            font-size: 14px;
+            font-size: 15px;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1.5px;
@@ -742,7 +1012,7 @@
         }
         .pricing-features li {
             padding: 10px 0;
-            font-size: 14px;
+            font-size: 15px;
             color: var(--gray-300);
             border-bottom: 1px solid rgba(255,255,255,0.04);
             display: flex;
@@ -759,7 +1029,7 @@
             text-align: center;
             margin-top: 40px;
             color: var(--gray-500);
-            font-size: 15px;
+            font-size: 16px;
         }
         .pricing-compare strong { color: var(--white); }
 
@@ -1167,7 +1437,7 @@
             letter-spacing: 2px;
         }
         .testimonial-card > p {
-            font-size: 0.95rem;
+            font-size: 1.1rem;
             color: var(--gray-300);
             line-height: 1.7;
             margin-bottom: 24px;
@@ -1192,11 +1462,11 @@
         }
         .testimonial-author strong {
             display: block;
-            font-size: 14px;
+            font-size: 15px;
             margin-bottom: 2px;
         }
         .testimonial-author span {
-            font-size: 12px;
+            font-size: 13px;
             color: var(--gray-500);
         }
 
@@ -1215,7 +1485,7 @@
         }
         .final-cta h2 {
             font-family: var(--font-display);
-            font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+            font-size: clamp(2.4rem, 5vw, 3.8rem);
             line-height: 1.15;
             margin-bottom: 20px;
             position: relative;
@@ -1228,7 +1498,7 @@
             font-style: italic;
         }
         .final-cta > .container > p {
-            font-size: 1.1rem;
+            font-size: 1.25rem;
             color: var(--gray-300);
             margin-bottom: 36px;
             position: relative;
@@ -1252,7 +1522,7 @@
         }
         .footer-brand p {
             color: var(--gray-500);
-            font-size: 14px;
+            font-size: 15px;
             margin-top: 10px;
         }
         .footer-links {
@@ -1261,7 +1531,7 @@
             gap: 30px;
         }
         .footer-col h4 {
-            font-size: 13px;
+            font-size: 14px;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1px;
@@ -1272,7 +1542,7 @@
             display: block;
             color: var(--gray-500);
             text-decoration: none;
-            font-size: 14px;
+            font-size: 15px;
             padding: 4px 0;
             transition: color 0.2s;
         }
@@ -1284,8 +1554,128 @@
             text-align: center;
         }
         .footer-bottom p {
-            font-size: 13px;
+            font-size: 14px;
             color: var(--gray-500);
+        }
+
+        /* ===== FAQ ===== */
+        .faq {
+            padding: 100px 0;
+        }
+        .faq-grid {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: 12px;
+            margin-bottom: 12px;
+            background: rgba(255,255,255,0.03);
+            overflow: hidden;
+            transition: background 0.3s ease, border-color 0.3s ease;
+        }
+        .faq-item:hover {
+            background: rgba(255,255,255,0.05);
+        }
+        .faq-item.active {
+            border-color: rgba(59, 107, 255, 0.2);
+            background: rgba(255,255,255,0.05);
+        }
+        .faq-question {
+            width: 100%;
+            padding: 20px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: none;
+            border: none;
+            color: white;
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-align: left;
+            gap: 16px;
+        }
+        .faq-question:hover { color: var(--blue-bright); }
+        .faq-toggle {
+            flex-shrink: 0;
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: rgba(59, 107, 255, 0.1);
+            color: var(--blue-bright);
+            font-size: 18px;
+            font-weight: 300;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+            background: var(--blue);
+            color: white;
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease;
+        }
+        .faq-answer-inner {
+            padding: 0 24px 20px;
+            font-size: 1.05rem;
+            color: var(--gray-300);
+            line-height: 1.7;
+        }
+
+        /* ===== COOKIE CONSENT ===== */
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 9999;
+            background: var(--navy-mid);
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            transform: translateY(100%);
+            transition: transform 0.4s ease;
+            box-shadow: 0 -4px 30px rgba(0,0,0,0.3);
+        }
+        .cookie-banner.visible {
+            transform: translateY(0);
+        }
+        .cookie-banner p {
+            font-size: 14px;
+            color: var(--gray-300);
+            margin: 0;
+        }
+        .cookie-banner a {
+            color: var(--blue-bright);
+            text-decoration: underline;
+        }
+        .cookie-accept {
+            padding: 10px 24px;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-family: var(--font-body);
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            white-space: nowrap;
+        }
+        .cookie-accept:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 15px rgba(59, 107, 255, 0.4);
         }
 
         /* ===== ANIMATIONS ===== */
@@ -1597,12 +1987,13 @@
     </style>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <!-- ===== NAVIGATION ===== -->
     <nav class="nav" id="nav">
         <div class="nav-inner">
-            <a href="#" class="nav-logo">
-                <span class="logo-icon">&#10022;</span> ResumeCraft
+            <a href="/" class="nav-logo">
+                <span class="logo-icon" aria-hidden="true">&#10022;</span> ResumeCraft
             </a>
             <div class="nav-links" id="navLinks">
                 <a href="#features">Features</a>
@@ -1617,6 +2008,7 @@
         </div>
     </nav>
 
+    <main id="main-content">
     <!-- ===== HERO ===== -->
     <section class="hero" id="hero">
         <div class="hero-orb hero-orb-1"></div>
@@ -1697,19 +2089,50 @@
             </div>
             <div class="problems-grid">
                 <div class="problem-card reveal">
-                    <div class="problem-icon">$$$</div>
+                    <div class="problem-icon" aria-hidden="true">$$$</div>
                     <h3>Insanely Overpriced</h3>
                     <p>Competitors charge $25&ndash;45/month for basic features. That's highway robbery for a document.</p>
                 </div>
                 <div class="problem-card reveal">
-                    <div class="problem-icon">&empty;</div>
+                    <div class="problem-icon" aria-hidden="true">&empty;</div>
                     <h3>Outdated Templates</h3>
                     <p>Same boring templates from 2015. Your resume looks like everyone else's in the pile.</p>
                 </div>
                 <div class="problem-card reveal">
-                    <div class="problem-icon">&oplus;</div>
+                    <div class="problem-icon" aria-hidden="true">&oplus;</div>
                     <h3>Needlessly Complex</h3>
                     <p>30 settings panels, confusing UI, and an hour wasted before you even type your name.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">How It Works</span>
+                <h2>Three Steps to Your <em>Perfect Resume</em></h2>
+                <p>No learning curve. No complicated setup. Just results.</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card reveal">
+                    <div class="step-number">1</div>
+                    <span class="step-icon" aria-hidden="true">&#128196;</span>
+                    <h3>Choose a Template</h3>
+                    <p>Pick from 50+ professional, ATS-friendly designs crafted by real designers.</p>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-number">2</div>
+                    <span class="step-icon" aria-hidden="true">&#9998;</span>
+                    <h3>Fill in Your Details</h3>
+                    <p>Type your info into our simple editor. AI helps you write better bullet points.</p>
+                </div>
+                <div class="step-card reveal">
+                    <div class="step-number">3</div>
+                    <span class="step-icon" aria-hidden="true">&#8615;</span>
+                    <h3>Download Your Resume</h3>
+                    <p>Export a pixel-perfect PDF ready to send to employers in one click.</p>
                 </div>
             </div>
         </div>
@@ -1724,22 +2147,22 @@
             </div>
             <div class="features-grid">
                 <div class="feature-card reveal">
-                    <div class="feature-icon">&#10038;</div>
+                    <div class="feature-icon" aria-hidden="true">&#10038;</div>
                     <h3>AI-Powered Writing</h3>
                     <p>Get smart suggestions for bullet points and summaries tailored to your industry and role.</p>
                 </div>
                 <div class="feature-card reveal">
-                    <div class="feature-icon">&#9678;</div>
+                    <div class="feature-icon" aria-hidden="true">&#9678;</div>
                     <h3>ATS-Optimized</h3>
                     <p>Every template passes Applicant Tracking Systems. Your resume actually gets seen by humans.</p>
                 </div>
                 <div class="feature-card reveal">
-                    <div class="feature-icon">&#9889;</div>
+                    <div class="feature-icon" aria-hidden="true">&#9889;</div>
                     <h3>Real-Time Preview</h3>
                     <p>See your resume update instantly as you type. What you see is exactly what you get.</p>
                 </div>
                 <div class="feature-card reveal">
-                    <div class="feature-icon">&#8615;</div>
+                    <div class="feature-icon" aria-hidden="true">&#8615;</div>
                     <h3>One-Click PDF Export</h3>
                     <p>Download a pixel-perfect PDF ready to send. Professional formatting, ATS-friendly output.</p>
                 </div>
@@ -1760,38 +2183,37 @@
                 <div class="template-card reveal">
                     <div class="template-preview tpl-modern">
                         <div class="tp-sidebar">
-                            <div class="tp-avatar"></div>
-                            <div class="tp-heading tp-w80" style="margin: 0 auto;"></div>
-                            <div class="tp-gap-sm"></div>
-                            <div class="tp-line tp-w90"></div>
-                            <div class="tp-line tp-w70"></div>
-                            <div class="tp-gap"></div>
-                            <div class="tp-section-label"></div>
-                            <div class="tp-line tp-w80"></div>
-                            <div class="tp-line tp-w60"></div>
-                            <div class="tp-line tp-w90"></div>
-                            <div class="tp-gap"></div>
-                            <div class="tp-section-label"></div>
-                            <div class="tp-line tp-w70"></div>
-                            <div class="tp-line tp-w50"></div>
+                            <div class="tp-name">James<br>Carter</div>
+                            <div class="tp-title-text">Product Designer</div>
+                            <div class="tp-contact-text">
+                                james.c@email.com<br>
+                                (312) 555-0198<br>
+                                Chicago, IL
+                            </div>
+                            <div class="tp-section-head">Skills</div>
+                            <div class="tp-skill-tags">
+                                <span class="tp-skill-tag">Figma</span>
+                                <span class="tp-skill-tag">Sketch</span>
+                                <span class="tp-skill-tag">Prototyping</span>
+                                <span class="tp-skill-tag">User Research</span>
+                                <span class="tp-skill-tag">Design Systems</span>
+                                <span class="tp-skill-tag">HTML/CSS</span>
+                            </div>
+                            <div class="tp-section-head">Education</div>
+                            <div class="tp-desc">B.F.A. Visual Design<br>RISD &bull; 2017</div>
                         </div>
                         <div class="tp-main">
-                            <div class="tp-heading tp-w70"></div>
-                            <div class="tp-gap-sm"></div>
-                            <div class="tp-section-label"></div>
-                            <div class="tp-line tp-w100"></div>
-                            <div class="tp-line tp-w90"></div>
-                            <div class="tp-line tp-w80"></div>
-                            <div class="tp-gap"></div>
-                            <div class="tp-heading tp-w50"></div>
-                            <div class="tp-line tp-w100"></div>
-                            <div class="tp-line tp-w70"></div>
-                            <div class="tp-gap"></div>
-                            <div class="tp-section-label"></div>
-                            <div class="tp-heading tp-w60"></div>
-                            <div class="tp-line tp-w100"></div>
-                            <div class="tp-line tp-w90"></div>
-                            <div class="tp-line tp-w80"></div>
+                            <div class="tp-section-head">Experience</div>
+                            <div class="tp-entry-name">Sr. Product Designer</div>
+                            <div class="tp-entry-meta">DesignLab &bull; 2021 &ndash; Present</div>
+                            <div class="tp-desc">Led redesign of core SaaS platform, increasing user engagement 40%. Built and maintained a component library used by 12 product teams.</div>
+                            <div style="height:4px"></div>
+                            <div class="tp-entry-name">UI/UX Designer</div>
+                            <div class="tp-entry-meta">Pixel Agency &bull; 2018 &ndash; 2021</div>
+                            <div class="tp-desc">Designed mobile and web experiences for 20+ clients. Conducted user testing sessions and iterated on wireframes.</div>
+                            <div class="tp-section-head">Projects</div>
+                            <div class="tp-entry-name">Design System v2.0</div>
+                            <div class="tp-desc">Created a unified design system with 80+ components, adopted across all product lines.</div>
                         </div>
                     </div>
                     <div class="template-info">
@@ -1802,32 +2224,24 @@
                 <!-- Classic -->
                 <div class="template-card reveal">
                     <div class="template-preview tpl-classic">
-                        <div class="tp-name-block"></div>
-                        <div class="tp-title-block"></div>
-                        <div style="display:flex;justify-content:center;gap:6px;margin-bottom:6px;">
-                            <div class="tp-line tp-w30" style="margin:0;"></div>
-                            <div class="tp-line tp-w30" style="margin:0;"></div>
+                        <div class="tp-header">
+                            <div class="tp-name">Elizabeth Warren</div>
+                            <div class="tp-title-text">Senior Software Engineer</div>
+                            <div class="tp-contact-text">e.warren@email.com &bull; (617) 555-0142 &bull; Boston, MA</div>
                         </div>
-                        <div class="tp-divider"></div>
-                        <div class="tp-body">
-                            <div class="tp-section-label"></div>
-                            <div class="tp-line tp-w100"></div>
-                            <div class="tp-line tp-w90"></div>
-                            <div class="tp-line tp-w80"></div>
-                            <div class="tp-gap"></div>
-                            <div class="tp-section-label"></div>
-                            <div class="tp-heading tp-w60"></div>
-                            <div class="tp-line tp-w100"></div>
-                            <div class="tp-line tp-w90"></div>
-                            <div class="tp-gap"></div>
-                            <div class="tp-heading tp-w50"></div>
-                            <div class="tp-line tp-w100"></div>
-                            <div class="tp-line tp-w70"></div>
-                            <div class="tp-gap"></div>
-                            <div class="tp-section-label"></div>
-                            <div class="tp-heading tp-w60"></div>
-                            <div class="tp-line tp-w80"></div>
-                        </div>
+                        <div class="tp-section-head">Professional Summary</div>
+                        <div class="tp-desc">Full-stack engineer with 8 years of experience building scalable web applications. Skilled in React, Node.js, and cloud architecture. Passionate about clean code and mentoring junior developers.</div>
+                        <div class="tp-section-head">Experience</div>
+                        <div class="tp-entry-name">Lead Software Engineer</div>
+                        <div class="tp-entry-meta">TechCorp Inc. &bull; 2020 &ndash; Present</div>
+                        <div class="tp-desc">Architected microservices platform serving 5M+ users. Reduced API latency by 60% through caching optimization. Led team of 8 engineers across 3 product squads.</div>
+                        <div style="height:3px"></div>
+                        <div class="tp-entry-name">Software Engineer</div>
+                        <div class="tp-entry-meta">StartupXYZ &bull; 2017 &ndash; 2020</div>
+                        <div class="tp-desc">Built core payment processing system handling $2M+ monthly transactions. Implemented CI/CD pipeline reducing deploy time 75%.</div>
+                        <div class="tp-section-head">Education</div>
+                        <div class="tp-entry-name">M.S. Computer Science</div>
+                        <div class="tp-entry-meta">MIT &bull; 2016</div>
                     </div>
                     <div class="template-info">
                         <span class="template-name">Classic</span>
@@ -1836,28 +2250,30 @@
                 <!-- Creative -->
                 <div class="template-card reveal">
                     <div class="template-preview tpl-creative">
-                        <div class="tp-header-block">
-                            <div class="tp-heading tp-w60"></div>
-                            <div class="tp-gap-sm"></div>
-                            <div class="tp-line tp-w40"></div>
-                            <div class="tp-gap-sm"></div>
-                            <div class="tp-line tp-w70"></div>
-                            <div class="tp-line tp-w50"></div>
+                        <div class="tp-header">
+                            <div class="tp-name">Anika Patel</div>
+                            <div class="tp-title-text">Creative Director</div>
+                            <div class="tp-contact-text">anika.p@email.com &bull; (213) 555-0167 &bull; Los Angeles, CA</div>
                         </div>
-                        <div class="tp-creative-body">
-                            <div class="tp-section-label"></div>
-                            <div class="tp-line tp-w100"></div>
-                            <div class="tp-line tp-w90"></div>
-                            <div class="tp-line tp-w80"></div>
-                            <div class="tp-gap"></div>
-                            <div class="tp-heading tp-w50"></div>
-                            <div class="tp-line tp-w100"></div>
-                            <div class="tp-line tp-w70"></div>
-                            <div class="tp-gap"></div>
-                            <div class="tp-section-label"></div>
-                            <div class="tp-heading tp-w60"></div>
-                            <div class="tp-line tp-w90"></div>
-                            <div class="tp-line tp-w80"></div>
+                        <div class="tp-body">
+                            <div class="tp-section-head">Experience</div>
+                            <div class="tp-entry-name">Creative Director</div>
+                            <div class="tp-entry-meta">BrandVision Agency &bull; 2021 &ndash; Present</div>
+                            <div class="tp-desc">Direct creative strategy for Fortune 500 clients. Led rebranding campaigns generating $12M in new revenue. Manage a team of 15 designers and copywriters.</div>
+                            <div style="height:3px"></div>
+                            <div class="tp-entry-name">Art Director</div>
+                            <div class="tp-entry-meta">Ogilvy &bull; 2018 &ndash; 2021</div>
+                            <div class="tp-desc">Produced award-winning campaigns for Nike and Spotify. Won 3 Webby Awards for interactive design.</div>
+                            <div class="tp-section-head">Skills</div>
+                            <div class="tp-skill-tags">
+                                <span class="tp-skill-tag">Brand Strategy</span>
+                                <span class="tp-skill-tag">Adobe Suite</span>
+                                <span class="tp-skill-tag">Motion Design</span>
+                                <span class="tp-skill-tag">Team Leadership</span>
+                            </div>
+                            <div class="tp-section-head">Education</div>
+                            <div class="tp-entry-name">B.A. Graphic Design</div>
+                            <div class="tp-entry-meta">ArtCenter &bull; 2017</div>
                         </div>
                     </div>
                     <div class="template-info">
@@ -1867,22 +2283,23 @@
                 <!-- Minimal -->
                 <div class="template-card reveal">
                     <div class="template-preview tpl-minimal">
-                        <div class="tp-name-block"></div>
-                        <div class="tp-line tp-w30" style="background:#bbb;height:2px;"></div>
+                        <div class="tp-name">David Kim</div>
+                        <div class="tp-title-text">Data Scientist</div>
+                        <div class="tp-contact-text">d.kim@email.com &bull; (415) 555-0183 &bull; San Francisco, CA</div>
                         <div class="tp-thin-rule"></div>
-                        <div class="tp-section-label"></div>
-                        <div class="tp-line tp-w100"></div>
-                        <div class="tp-line tp-w90"></div>
-                        <div class="tp-line tp-w70"></div>
-                        <div class="tp-gap"></div>
-                        <div class="tp-section-label"></div>
-                        <div class="tp-line tp-w80"></div>
-                        <div class="tp-line tp-w100"></div>
-                        <div class="tp-line tp-w60"></div>
-                        <div class="tp-gap"></div>
-                        <div class="tp-section-label"></div>
-                        <div class="tp-line tp-w70"></div>
-                        <div class="tp-line tp-w50"></div>
+                        <div class="tp-section-head">Experience</div>
+                        <div class="tp-entry-name">Senior Data Scientist</div>
+                        <div class="tp-entry-meta">Airbnb &bull; 2022 &ndash; Present</div>
+                        <div class="tp-desc">Built ML models improving search ranking by 25%. Designed A/B testing framework used across 40+ experiments quarterly.</div>
+                        <div style="height:4px"></div>
+                        <div class="tp-entry-name">Data Scientist</div>
+                        <div class="tp-entry-meta">Stripe &bull; 2019 &ndash; 2022</div>
+                        <div class="tp-desc">Developed fraud detection system saving $8M annually. Created automated reporting dashboards for executive team.</div>
+                        <div class="tp-section-head">Education</div>
+                        <div class="tp-entry-name">M.S. Statistics</div>
+                        <div class="tp-entry-meta">Stanford University &bull; 2019</div>
+                        <div class="tp-section-head">Skills</div>
+                        <div class="tp-desc">Python &bull; TensorFlow &bull; SQL &bull; R &bull; Spark &bull; Tableau</div>
                     </div>
                     <div class="template-info">
                         <span class="template-name">Minimal</span>
@@ -1953,7 +2370,7 @@
                     <h3>Build Your Resume for Free</h3>
                     <p>Enter your email to start building. We'll save your progress and send you job tips.</p>
                     <div class="email-capture-form">
-                        <input type="email" id="captureEmail" placeholder="you@email.com">
+                        <input type="email" id="captureEmail" placeholder="you@email.com" aria-label="Email address">
                         <button onclick="submitEmail()">Start Building</button>
                     </div>
                     <div class="email-capture-fine-print">No spam, ever. Unsubscribe anytime.</div>
@@ -2000,7 +2417,7 @@
             </div>
             <div class="testimonials-grid">
                 <div class="testimonial-card reveal">
-                    <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <div class="testimonial-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
                     <p>"I landed 3 interviews in my first week after switching to ResumeCraft. The templates are gorgeous and it took me 10 minutes."</p>
                     <div class="testimonial-author">
                         <div class="testimonial-avatar" style="background: linear-gradient(135deg, #3b6bff, #00c8ff);">JM</div>
@@ -2011,7 +2428,7 @@
                     </div>
                 </div>
                 <div class="testimonial-card reveal">
-                    <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <div class="testimonial-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
                     <p>"Was paying $30/month for Resume.io. Switched to ResumeCraft and honestly the templates are better. Saving $300 a year."</p>
                     <div class="testimonial-author">
                         <div class="testimonial-avatar" style="background: linear-gradient(135deg, #10b981, #06b6d4);">DK</div>
@@ -2022,7 +2439,7 @@
                     </div>
                 </div>
                 <div class="testimonial-card reveal">
-                    <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <div class="testimonial-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
                     <p>"The AI suggestions helped me rewrite my experience section. Got callbacks from Google and Apple within a week. Seriously."</p>
                     <div class="testimonial-author">
                         <div class="testimonial-avatar" style="background: linear-gradient(135deg, #f59e0b, #ef4444);">AR</div>
@@ -2030,6 +2447,64 @@
                             <strong>Aisha R.</strong>
                             <span>Product Designer</span>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">FAQ</span>
+                <h2>Got <em>Questions?</em></h2>
+                <p>Everything you need to know about ResumeCraft.</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-1">
+                        Is it really free?
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer" id="faq-answer-1" role="region">
+                        <div class="faq-answer-inner">Yes! You can build and preview your resume completely free. We only charge a small one-time fee ($5) when you want to download the PDF, or you can go Pro for $5/month for unlimited downloads and premium features.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">
+                        Will my resume pass ATS systems?
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer" id="faq-answer-2" role="region">
+                        <div class="faq-answer-inner">Absolutely. Every template is designed and tested to pass Applicant Tracking Systems. We use clean formatting, standard fonts, and proper heading hierarchy so your resume gets seen by real humans, not filtered out by robots.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3">
+                        Can I download as PDF?
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer" id="faq-answer-3" role="region">
+                        <div class="faq-answer-inner">Yes! One-click PDF export is available. Free users can download individual PDFs for $5 each, and Pro members get unlimited PDF and DOCX downloads included in their subscription.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-4">
+                        What's included in Pro?
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer" id="faq-answer-4" role="region">
+                        <div class="faq-answer-inner">Pro ($5/month) includes unlimited resumes, all 50+ premium templates, AI writing assistant, PDF &amp; DOCX export, cover letter builder, and priority support. It's everything you need to land your dream job.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-5">
+                        Can I cancel anytime?
+                        <span class="faq-toggle" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-answer" id="faq-answer-5" role="region">
+                        <div class="faq-answer-inner">Of course. No contracts, no hidden fees, no cancellation hoops. You can cancel your Pro subscription anytime from your account settings, and you'll keep access until the end of your billing period.</div>
                     </div>
                 </div>
             </div>
@@ -2045,11 +2520,13 @@
         </div>
     </section>
 
+    </main>
+
     <!-- ===== FOOTER ===== -->
     <footer class="footer">
         <div class="footer-inner">
             <div class="footer-brand">
-                <a href="#" class="nav-logo"><span class="logo-icon">&#10022;</span> ResumeCraft</a>
+                <a href="/" class="nav-logo"><span class="logo-icon" aria-hidden="true">&#10022;</span> ResumeCraft</a>
                 <p>Beautiful resumes, honestly priced.</p>
             </div>
             <div class="footer-links">
@@ -2065,7 +2542,7 @@
                     <a href="#">About</a>
                     <a href="#">Blog</a>
                     <a href="#">Careers</a>
-                    <a href="#">Contact</a>
+                    <a href="mailto:hello@resumecraft.com">Contact</a>
                 </div>
                 <div class="footer-col">
                     <h4>Legal</h4>
@@ -2084,7 +2561,7 @@
     <div class="paywall-modal" id="paywallModal">
         <div class="paywall-content">
             <button class="paywall-close" onclick="closePaywall()">&times;</button>
-            <div class="paywall-icon">&#128196;</div>
+            <div class="paywall-icon" aria-hidden="true">&#128196;</div>
             <h3>Your resume is ready!</h3>
             <p>Download your professional resume for a one-time payment.</p>
             <div class="paywall-price">$5</div>
@@ -2097,6 +2574,12 @@
                 <a href="https://buy.stripe.com/YOUR_PRO_SUBSCRIPTION_LINK">Get Pro &mdash; $5/mo &rarr;</a>
             </div>
         </div>
+    </div>
+
+    <!-- ===== COOKIE CONSENT ===== -->
+    <div class="cookie-banner" id="cookieBanner" role="alert" aria-live="polite">
+        <p>We use cookies to improve your experience. By continuing, you agree to our <a href="#">Cookie Policy</a>.</p>
+        <button class="cookie-accept" id="cookieAccept">Accept</button>
     </div>
 
     <script>
@@ -2151,7 +2634,8 @@
         // Stagger children in grids
         document.querySelectorAll(
             '.problems-grid .reveal, .features-grid .reveal, .templates-grid .reveal, ' +
-            '.testimonials-grid .reveal, .pricing-grid .reveal, .stats-inner .reveal'
+            '.testimonials-grid .reveal, .pricing-grid .reveal, .stats-inner .reveal, ' +
+            '.steps-grid .reveal, .faq-grid .reveal'
         ).forEach(el => {
             const siblings = Array.from(el.parentElement.children).filter(s => s.classList.contains('reveal'));
             const index = siblings.indexOf(el);
@@ -2232,31 +2716,31 @@
             return `
                 <div class="form-row">
                     <div class="form-group">
-                        <label>Full Name</label>
-                        <input type="text" data-section="personal" data-field="name" value="${esc(p.name)}" placeholder="John Doe">
+                        <label for="field-personal-name">Full Name</label>
+                        <input id="field-personal-name" type="text" data-section="personal" data-field="name" value="${esc(p.name)}" placeholder="John Doe">
                     </div>
                     <div class="form-group">
-                        <label>Job Title</label>
-                        <input type="text" data-section="personal" data-field="title" value="${esc(p.title)}" placeholder="Product Designer">
+                        <label for="field-personal-title">Job Title</label>
+                        <input id="field-personal-title" type="text" data-section="personal" data-field="title" value="${esc(p.title)}" placeholder="Product Designer">
                     </div>
                 </div>
                 <div class="form-row">
                     <div class="form-group">
-                        <label>Email</label>
-                        <input type="email" data-section="personal" data-field="email" value="${esc(p.email)}" placeholder="you@email.com">
+                        <label for="field-personal-email">Email</label>
+                        <input id="field-personal-email" type="email" data-section="personal" data-field="email" value="${esc(p.email)}" placeholder="you@email.com">
                     </div>
                     <div class="form-group">
-                        <label>Phone</label>
-                        <input type="tel" data-section="personal" data-field="phone" value="${esc(p.phone)}" placeholder="(555) 123-4567">
+                        <label for="field-personal-phone">Phone</label>
+                        <input id="field-personal-phone" type="tel" data-section="personal" data-field="phone" value="${esc(p.phone)}" placeholder="(555) 123-4567">
                     </div>
                 </div>
                 <div class="form-group">
-                    <label>Location</label>
-                    <input type="text" data-section="personal" data-field="location" value="${esc(p.location)}" placeholder="City, State">
+                    <label for="field-personal-location">Location</label>
+                    <input id="field-personal-location" type="text" data-section="personal" data-field="location" value="${esc(p.location)}" placeholder="City, State">
                 </div>
                 <div class="form-group">
-                    <label>Professional Summary</label>
-                    <textarea data-section="personal" data-field="summary" placeholder="Write a brief summary of your experience...">${esc(p.summary)}</textarea>
+                    <label for="field-personal-summary">Professional Summary</label>
+                    <textarea id="field-personal-summary" data-section="personal" data-field="summary" placeholder="Write a brief summary of your experience...">${esc(p.summary)}</textarea>
                 </div>
             `;
         }
@@ -2272,27 +2756,27 @@
                         </div>
                         <div class="form-row">
                             <div class="form-group">
-                                <label>Job Title</label>
-                                <input type="text" data-section="experience" data-index="${i}" data-field="title" value="${esc(exp.title)}" placeholder="Product Designer">
+                                <label for="field-exp-title-${i}">Job Title</label>
+                                <input id="field-exp-title-${i}" type="text" data-section="experience" data-index="${i}" data-field="title" value="${esc(exp.title)}" placeholder="Product Designer">
                             </div>
                             <div class="form-group">
-                                <label>Company</label>
-                                <input type="text" data-section="experience" data-index="${i}" data-field="company" value="${esc(exp.company)}" placeholder="Company Name">
+                                <label for="field-exp-company-${i}">Company</label>
+                                <input id="field-exp-company-${i}" type="text" data-section="experience" data-index="${i}" data-field="company" value="${esc(exp.company)}" placeholder="Company Name">
                             </div>
                         </div>
                         <div class="form-row">
                             <div class="form-group">
-                                <label>Start Date</label>
-                                <input type="text" data-section="experience" data-index="${i}" data-field="startDate" value="${esc(exp.startDate)}" placeholder="2021">
+                                <label for="field-exp-start-${i}">Start Date</label>
+                                <input id="field-exp-start-${i}" type="text" data-section="experience" data-index="${i}" data-field="startDate" value="${esc(exp.startDate)}" placeholder="2021">
                             </div>
                             <div class="form-group">
-                                <label>End Date</label>
-                                <input type="text" data-section="experience" data-index="${i}" data-field="endDate" value="${esc(exp.endDate)}" placeholder="Present">
+                                <label for="field-exp-end-${i}">End Date</label>
+                                <input id="field-exp-end-${i}" type="text" data-section="experience" data-index="${i}" data-field="endDate" value="${esc(exp.endDate)}" placeholder="Present">
                             </div>
                         </div>
                         <div class="form-group">
-                            <label>Description</label>
-                            <textarea data-section="experience" data-index="${i}" data-field="description" placeholder="Describe your responsibilities and achievements...">${esc(exp.description)}</textarea>
+                            <label for="field-exp-desc-${i}">Description</label>
+                            <textarea id="field-exp-desc-${i}" data-section="experience" data-index="${i}" data-field="description" placeholder="Describe your responsibilities and achievements...">${esc(exp.description)}</textarea>
                         </div>
                     </div>
                 `;
@@ -2311,17 +2795,17 @@
                             <button class="btn-remove" onclick="removeEducation(${i})">Remove</button>
                         </div>
                         <div class="form-group">
-                            <label>School / University</label>
-                            <input type="text" data-section="education" data-index="${i}" data-field="school" value="${esc(edu.school)}" placeholder="University of California">
+                            <label for="field-edu-school-${i}">School / University</label>
+                            <input id="field-edu-school-${i}" type="text" data-section="education" data-index="${i}" data-field="school" value="${esc(edu.school)}" placeholder="University of California">
                         </div>
                         <div class="form-row">
                             <div class="form-group">
-                                <label>Degree</label>
-                                <input type="text" data-section="education" data-index="${i}" data-field="degree" value="${esc(edu.degree)}" placeholder="B.S. in Computer Science">
+                                <label for="field-edu-degree-${i}">Degree</label>
+                                <input id="field-edu-degree-${i}" type="text" data-section="education" data-index="${i}" data-field="degree" value="${esc(edu.degree)}" placeholder="B.S. in Computer Science">
                             </div>
                             <div class="form-group">
-                                <label>Year</label>
-                                <input type="text" data-section="education" data-index="${i}" data-field="year" value="${esc(edu.year)}" placeholder="2020">
+                                <label for="field-edu-year-${i}">Year</label>
+                                <input id="field-edu-year-${i}" type="text" data-section="education" data-index="${i}" data-field="year" value="${esc(edu.year)}" placeholder="2020">
                             </div>
                         </div>
                     </div>
@@ -2494,6 +2978,42 @@
         });
 
         initEmailCapture();
+
+        // ===== FAQ ACCORDION =====
+        document.querySelectorAll('.faq-question').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                var item = this.parentElement;
+                var isActive = item.classList.contains('active');
+
+                // Close all items
+                document.querySelectorAll('.faq-item.active').forEach(function(openItem) {
+                    openItem.classList.remove('active');
+                    openItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                    openItem.querySelector('.faq-answer').style.maxHeight = null;
+                });
+
+                // Open clicked item if it wasn't already open
+                if (!isActive) {
+                    item.classList.add('active');
+                    this.setAttribute('aria-expanded', 'true');
+                    var answer = item.querySelector('.faq-answer');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                }
+            });
+        });
+
+        // ===== COOKIE CONSENT =====
+        (function() {
+            if (localStorage.getItem('rc_cookies_accepted')) return;
+            var banner = document.getElementById('cookieBanner');
+            setTimeout(function() {
+                banner.classList.add('visible');
+            }, 1500);
+            document.getElementById('cookieAccept').addEventListener('click', function() {
+                localStorage.setItem('rc_cookies_accepted', 'true');
+                banner.classList.remove('visible');
+            });
+        })();
 
         // Auto-trigger download after Stripe payment redirect
         if (isPaid) {
